@@ -1,0 +1,28 @@
+**24 May 2017 - 31 May 2017**
+* Replaced gazebo2 with gazebo7  
+    * Intel RealSense Gazebo Plugin works only on gazebo7
+* Installed the ardrone_autonomy and ardrone_simulator_gazebo7 packages   
+    * ardrone_autonomy - drivers for ardrone   
+    * ardrone_simulator_gazebo7 - tum_simulator for ardrone for gazebo7 on ROS Indigo
+* Wrote a python script for keyboard control of the ardrone
+* Wrote python scripts to navigate the ardrone based on an aruco marker using PID control
+    * Using front camera
+    * Using bottom camera to land on the marker
+    * Using bottom camera to trace a square
+    * Difficulties - Getting the right values for the PID parameters
+* Installed the realsense_gazebo_plugin package
+    * Contains gazebo plugins for the Intel RealSense R200 camera
+    * Publishes color, depth, ir and ir2 image data
+* Installed the ROS realsense package
+    * Package to interface Intel RealSense cameras with ROS
+    * Publishes color, depth, ir and ir2 image data
+    * Publishes pointcloud data
+* Installed the depth_image_proc package
+    * Package to get pointcloud data from depth and color images and camera info using the pointcloud_xyzrgb nodelet
+    * Difficulties:
+        * Problem: The gazebo plugin for realsense does not publish camera metadata and calibration parameters(camera info)   
+          Solution: Wrote a python script to publish camera info (obtained from the physical realsense camera) for depth and color cameras in sync with the image data
+        * Problem: The frame of the depth image had to be changed to that of the color image for the package to function   
+          Solution: Used the register nodelet of the package to transform the frame of the depth image to the frame of the color image
+        * Problem: Register nodelet requires a transform from the depth image to the color image   
+          Solution: Created a static_transform_publisher node to publish tf data (based on placement of the depth and color cameras in the SDF model of the realsense camera)
