@@ -1,6 +1,7 @@
 **24 May 2017 - 31 May 2017**
 * Replaced gazebo2 with gazebo7  
     * Intel RealSense Gazebo Plugin works only on gazebo7
+    * Run bash_scripts/install_gazebo7.sh to install gazebo7 on ROS Indigo
 * Installed the ardrone_autonomy and ardrone_simulator_gazebo7 packages   
     * ardrone_autonomy - drivers for ardrone   
     * ardrone_simulator_gazebo7 - tum_simulator for ardrone for gazebo7 on ROS Indigo
