@@ -23,6 +23,8 @@
     * Difficulties:
         * Problem: The gazebo plugin for realsense does not publish camera metadata and calibration parameters(camera info)   
           Solution: Wrote a python script to publish camera info (obtained from the physical realsense camera) for depth and color cameras in sync with the image data
+        * Problem: The default encoding of the depth image is mono16, which is not supported by the depth_image_proc nodelets
+          Solution: Changed the encoding of the depth image from mono16 to 16UC1 using the toCvShare function of the cv_bridge library
         * Problem: The frame of the depth image had to be changed to that of the color image for the package to function   
           Solution: Used the register nodelet of the package to transform the frame of the depth image to the frame of the color image
         * Problem: Register nodelet requires a transform from the depth image to the color image   
