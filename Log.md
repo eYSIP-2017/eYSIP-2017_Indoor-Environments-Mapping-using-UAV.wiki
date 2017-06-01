@@ -32,7 +32,7 @@
    
 **1 June 2017**
 * Researched about the various mapping techniques available in ROS   
-    * octomaps require a localization process(e.g. gmapping) running in the background, whereas RTABmap comes packed with SLAM which is used for localization and loop closure detection. Hence we chose to use RTABmap to create a map of the environment
+    * octomaps require a localization process(e.g. hector_mapping) running in the background, whereas RTABmap comes packed with SLAM which is used for localization and loop closure detection. Hence we chose to use RTABmap to create a map of the environment
 * Installed the ROS RTABmap package:   
     `sudo apt-get install ros-indigo-rtabmap-ros`
 * Wrote a python script to publish Odometry information of the ardrone in gazebo
