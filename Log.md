@@ -28,4 +28,13 @@
         * Problem: The frame of the depth image had to be changed to that of the color image for the package to function   
           Solution: Used the register nodelet of the package to transform the frame of the depth image to the frame of the color image
         * Problem: Register nodelet requires a transform from the depth image to the color image   
-          Solution: Created a static_transform_publisher node to publish tf data (based on placement of the depth and color cameras in the SDF model of the realsense camera)
+          Solution: Created a static_transform_publisher node to publish tf data (based on placement of the depth and color cameras in the SDF model of the realsense camera)   
+   
+**1 June 2017**
+* Researched about the various mapping techniques available in ROS   
+    * octomaps require a localization process(e.g. gmapping) running in the background, whereas RTABmap comes packed with SLAM which is used for localization and loop closure detection. Hence we chose to use RTABmap to create a map of the environment
+* Installed the ROS RTABmap package:   
+    `sudo apt-get install ros-indigo-rtabmap-ros`
+* Wrote a python script to publish Odometry information of the ardrone in gazebo
+* Created a static_tranform_publisher node to publish tf data for the links in the quadrotor
+
