@@ -38,3 +38,6 @@
 * Wrote a python script to publish Odometry information of the ardrone in gazebo
 * Created a static_tranform_publisher node to publish tf data for the links in the quadrotor
 
+**1 June 2017**
+* Created a launch to generate a map using rtabmap_ros
+* Started literature review of autonomous mapping
