@@ -41,3 +41,8 @@
 **2 June 2017**
 * Created a launch to generate a map using rtabmap_ros
 * Started literature review of autonomous mapping
+
+**5 June 2017**  
+* Created a world file for the drone to map
+* Wrote a bash script to launch all necessary processes
+* Literature review
