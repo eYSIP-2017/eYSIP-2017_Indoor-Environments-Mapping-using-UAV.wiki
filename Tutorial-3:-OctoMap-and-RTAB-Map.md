@@ -27,7 +27,7 @@ Left: Recursive subdivision of a cube into octants. Right: The corresponding oct
   * The loop closure detector in RTAB-Map uses a bag-of-words approach to determinate how likely a new image comes from a previous location or a new location
   * The visual features used by RTAB-Map can be computed using a number of popular techniques from computer vision including SIFT, SURF, BRIEF, FAST, etc
 
-[[images/rtabmap-picture.jpg]] [[images/rtabmap-picture-features.jpg]]
+[[images/rtabmap-picture.jpg]] [[images/rtabmap-picture-features.jpg]] {:height="36px" width="36px"}
 
 * OctoMap Vs RTAB-Map
   * OctoMap is only a mapping approach. It is an efficient way of storing and manipulating 3D maps
@@ -40,4 +40,3 @@ Left: Recursive subdivision of a cube into octants. Right: The corresponding oct
   * https://en.wikipedia.org/wiki/Octree
   * https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
   * http://www.pirobot.org/wordpress/rtab-map-saves-the-kidnapped-robot/
-
