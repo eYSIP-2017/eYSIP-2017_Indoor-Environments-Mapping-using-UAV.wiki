@@ -1,5 +1,5 @@
 # Indoor Environment Mapping Tutorials  
-## Autonomous Mapping  
+## Keyboard Mapping  
   
 * Required ROS Packages  
   * For using Realsense R200 camera in Gazebo
