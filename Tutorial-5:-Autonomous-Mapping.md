@@ -7,14 +7,14 @@
   * For registering the depth image to colour image frame 
     1. depth_image_proc - [1]
     2. image_common - [1]
-For generation of point clouds from colour and registered depth image
-rtabmap_ros - sudo apt-get install ros-indigo-rtabmap-ros
-For frontier based exploration
-autonomous_exploration - [1]
-For path planning 
- move_it - sudo apt-get install ros-indigo-moveit
-For keyboard control of the ARDrone
-cvg_sim_gazebo - [1]
+  * For generation of point clouds from colour and registered depth image
+    1. rtabmap_ros - sudo apt-get install ros-indigo-rtabmap-ros
+  * For frontier based exploration
+    1. autonomous_exploration - [1]
+  * For path planning 
+    1. move_it - sudo apt-get install ros-indigo-moveit
+  * For keyboard control of the ARDrone
+    1. cvg_sim_gazebo - [1]
 
 * Required Files
   * ardrone_testworld.launch (cvg_sim_gazebo/launch) - Launches a test world with the ARDrone in Gazebo
