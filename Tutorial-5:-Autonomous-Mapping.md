@@ -41,8 +41,8 @@
 Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package
 
 * Appendix
-  * Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
-  * Link to install Gazebo7 - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/install_gazebo7.sh
-  * Bash Script to launch all nodes and scripts for autonomous mapping -  https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/autonomous_mapping.sh
-  * Full video link - https://youtu.be/kXyV3OpbWo8
-  * Video for explanation of the autonomous mapping algorithm - TODO
+  1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
+  2. Link to install Gazebo7 - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/install_gazebo7.sh
+  3. Bash Script to launch all nodes and scripts for autonomous mapping -  https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/autonomous_mapping.sh
+  4. Full video link - https://youtu.be/kXyV3OpbWo8
+  5. Video for explanation of the autonomous mapping algorithm - TODO
