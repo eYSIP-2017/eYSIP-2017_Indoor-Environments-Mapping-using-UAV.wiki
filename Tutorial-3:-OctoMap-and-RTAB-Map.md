@@ -7,6 +7,8 @@
 
 [[images/octree.png]]
 
+Left: Recursive subdivision of a cube into octants. Right: The corresponding octree.  
+
 * OctoMap
   * The OctoMap library implements a 3D occupancy grid mapping approach, providing data structures and mapping algorithms in C++ particularly suited for robotics
   * The map implementation is based on an Octree and is designed to meet the following requirements:
