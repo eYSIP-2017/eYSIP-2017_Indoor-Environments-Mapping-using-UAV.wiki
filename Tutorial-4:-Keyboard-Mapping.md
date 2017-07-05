@@ -19,3 +19,11 @@
   * ardrone_get_odometry.py (cvg_sim_gazebo/scripts) - Run a script to fetch pose of the ardrone in Gazebo and publish the tf
   * realsense.launch (realsense_gazebo_plugin/launch) - Launch the RTAB-Map package
   * keyboard.py (cvg_sim_gazebo/scripts) - Start the keyboard tele-op to control the drone in Gazebo
+
+* Procedure
+  * Launch demo.launch present in realsense_gazebo_plugin package to start the simulated world along which has the ARDrone with a Realsense R200 camera mounted on it
+  * Launch register.launch present in realsense_gazebo_plugin package to register the depth image stream to the colour image stream
+  * Run the script pub_camera_info.py to publish fake camera metadata for the simulated Realsense R200 camera
+  * Run the script ardrone_get_odometry.py present in cvg_sim_gazebo package to fetch pose of the ardrone in Gazebo and to publish the corresponding transform (tf)
+  * Launch rtabmap.launch present in realsense_gazebo_plugin package to start RTAB-Map package which will start the incremental mapping process
+  * Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package and move the ARDrone to build a map of the world. 
