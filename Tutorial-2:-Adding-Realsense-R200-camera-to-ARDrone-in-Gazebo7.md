@@ -3,9 +3,9 @@
 
 * Required ROS Packages
   * For simulation of  ARDrone in Gazebo 
-    1. ardrone_simulator_gazebo7 [2] - [1]
+    1. ardrone_simulator_gazebo7 <sup>[2]</sup> - [1]
   * For simulation of Realsense R200 in Gazebo
-    1. realsense_gazebo_plugin [2] - [1]
+    1. realsense_gazebo_plugin <sup>[2]</sup> - [1]
 
 * URDF File format 
   * The Universal Robotic Description Format (URDF) is an XML file format used in ROS to describe all elements of a robot
