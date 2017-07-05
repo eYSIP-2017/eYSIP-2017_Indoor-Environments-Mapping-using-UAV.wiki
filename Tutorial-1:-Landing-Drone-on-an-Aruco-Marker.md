@@ -3,7 +3,7 @@
   
 * Required ROS Packages  
   * For simulation of  ARDrone in Gazebo 
-    1. ardrone_simulator_gazebo7 [2] - [1]
+    1. ardrone_simulator_gazebo7 <sup>[2]</sup> - [1]
   * For Aruco marker detection and pose calculation
     1. marker_pose_detection - [1]
     2. aruco_ros - [1]
