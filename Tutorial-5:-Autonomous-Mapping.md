@@ -38,7 +38,7 @@
   6. Launch moveit.launch present in move_it package to start the MoveIt! path planner
   7. Run the scripts server.py and client.py present in realsense_gazebo_plugin package to start the actionlib server and client to execute the waypoints from MoveIt!
   8. Launch fbet.launch present in realsense_gazebo_plugin package to generate goals for autonomous mapping
-Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package
+  9. Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package
 
 * Appendix
 1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
