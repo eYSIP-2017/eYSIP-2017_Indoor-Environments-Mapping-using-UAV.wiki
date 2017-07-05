@@ -22,10 +22,10 @@
     4. Rotation along Z axis (Yaw)
 
 * Procedure
-  1. Launch the ardrone_testworld.launch present in cvg_sim_gazebo package inside ardrone_simulator_gazebo7 folder
-  2. Drag and drop an aruco marker into the world from the insert tab in the left pane of Gazebo
-  3. Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package and fly the drone until the the ArUco is visible in the bottom camera feed
-  4. Start the aruco_land.py script to hover the drone directly above the ArUco marker
+  * Launch the ardrone_testworld.launch present in cvg_sim_gazebo package inside ardrone_simulator_gazebo7 folder
+  * Drag and drop an aruco marker into the world from the insert tab in the left pane of Gazebo
+  * Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package and fly the drone until the the ArUco is visible in the bottom camera feed
+  * Start the aruco_land.py script to hover the drone directly above the ArUco marker
 
 * Appendix
 1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
