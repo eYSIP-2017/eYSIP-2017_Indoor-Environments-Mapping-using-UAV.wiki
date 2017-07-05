@@ -17,10 +17,17 @@
     1. cvg_sim_gazebo - [1]
 
 * Required Files
-  * ardrone_testworld.launch (cvg_sim_gazebo/launch) - Launches a test world with the ARDrone in Gazebo
-  * keyboard.py (cvg_sim_gazebo/scripts) - Script to takeoff, reset, land and fly ARDrone using keyboard.
-  * aruco_land.py (cvg_sim_gazebo/scripts) - Script to start the required PID loops and control the drones position with   respect to the aruco marker using the bottom camera feed from ARDrone.
-
+  * ardrone_realsense.launch (realsense_gazebo_plugin/launch) - Launch Gazebo7 and load the simulated world
+  * register.launch (realsense_gazebo_plugin/launch) - Launch  a nodelet to register the depth image to the colour image frame
+  * pub_camera_info.py (realsense_gazebo_plugin/scripts) - Run a script to publish fake depth and color camera info for the simulated cameras
+  * rtabmap_pcl.launch (realsense_gazebo_plugin/launch) - Launch nodelet to convert depth and color image to pointcloud
+  * ardrone_get_odometry.py (cvg_sim_gazebo/scripts) - Run a script to fetch pose of the ardrone in Gazebo and publish the tf
+  * moveit.launch (roslaunch move_it/launch) -  Launch the MoveIt! path planner
+  * send_goal.py (realsense_gazebo_plugin/scripts) - Start the script to send goals to MoveIt! 
+  * server.py (realsense_gazebo_plugin/scripts) - Start the actionlib server to execute the waypoints from MoveIt!
+  * client.py (realsense_gazebo_plugin/scripts) - Start the actionlib client to execute the waypoints from MoveIt!
+  * keyboard.py (cvg_sim_gazebo/scripts) - Start the keyboard tele-op to control the drone in Gazebo
+  * fbet.launch (realsense_gazebo_plugin/launch) - Launch the node to generate goals for autonomous mapping
 * PID Loops
   * Four PID loops are used in the aruco_land.py script to control the drones position.
     1. Translation along X axis (Roll)
