@@ -28,18 +28,17 @@
   * client.py (realsense_gazebo_plugin/scripts) - Start the actionlib client to execute the waypoints from MoveIt!
   * keyboard.py (cvg_sim_gazebo/scripts) - Start the keyboard tele-op to control the drone in Gazebo
   * fbet.launch (realsense_gazebo_plugin/launch) - Launch the node to generate goals for autonomous mapping
-* PID Loops
-  * Four PID loops are used in the aruco_land.py script to control the drones position.
-    1. Translation along X axis (Roll)
-    2. Translation along Y axis (Pitch)
-    3. Translation along Z axis (Altitude)
-    4. Rotation along Z axis (Yaw)
 
 * Procedure
-  1. Launch the ardrone_testworld.launch present in cvg_sim_gazebo package inside ardrone_simulator_gazebo7 folder
-  2. Drag and drop an aruco marker into the world from the insert tab in the left pane of Gazebo
-  3. Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package and fly the drone until the the ArUco is visible in the bottom camera feed
-  4. Start the aruco_land.py script to hover the drone directly above the ArUco marker
+  1. Launch ardrone_realsense.launch present in realsense_gazebo_plugin package to start the simulated world along which has the ARDrone with a Reaalsense R200 camera mounted on it
+  2. Launch register.launch present in realsense_gazebo_plugin package to register the depth image stream to the colour image stream
+  3. Run the script pub_camera_info.py to publish fake camera metadata for the simulated Realsense R200 camera
+  4. Launch rtabmap_pcl.launch present in realsense_gazebo_plugin package to generate point clouds from the depth and colour images
+  5. Run the script ardrone_get_odometry.py present in cvg_sim_gazebo package to fetch pose of the ardrone in Gazebo and to publish the corresponding transform (tf)
+  6. Launch moveit.launch present in move_it package to start the MoveIt! path planner
+  7. Run the scripts server.py and client.py present in realsense_gazebo_plugin package to start the actionlib server and client to execute the waypoints from MoveIt!
+  8. Launch fbet.launch present in realsense_gazebo_plugin package to generate goals for autonomous mapping
+Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package
 
 * Appendix
   * Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
