@@ -26,6 +26,7 @@
 [[images/black_and_yellow.png]]
     3. Red - RTAB-Map has lost track of the camera’s location. To start the mapping process again point the camera to a previously mapped location and click on the ‘Reset Odometry’ option in the Detection menu.
   * Video link - https://youtu.be/eghTYsVoqck 
+[[images/red_and_reset.png]]
 
 * References
   * http://introlab.github.io/rtabmap/
