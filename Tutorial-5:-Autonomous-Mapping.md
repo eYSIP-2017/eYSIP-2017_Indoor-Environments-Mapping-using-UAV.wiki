@@ -3,10 +3,10 @@
   
 * Required ROS Packages  
   * For using Realsense R200 camera in Gazebo
-realsense_gazebo_plugin [2] - [1]
-For registering the depth image to colour image frame 
-depth_image_proc - [1]
-image_common - [1]
+    1. realsense_gazebo_plugin [2] - [1]
+  * For registering the depth image to colour image frame 
+    1. depth_image_proc - [1]
+    2. image_common - [1]
 For generation of point clouds from colour and registered depth image
 rtabmap_ros - sudo apt-get install ros-indigo-rtabmap-ros
 For frontier based exploration
