@@ -29,9 +29,9 @@
   * For mapping, OctoMap requires a backend SLAM package for localisation and loop closure detection while it is possible to do mapping with just RTAB-Map
 
 * References
-  1. http://octomap.github.io
-  2. http://introlab.github.io/rtabmap/
-  3. https://en.wikipedia.org/wiki/Octree
-  4. https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
-  5. http://www.pirobot.org/wordpress/rtab-map-saves-the-kidnapped-robot/
+  * http://octomap.github.io
+  * http://introlab.github.io/rtabmap/
+  * https://en.wikipedia.org/wiki/Octree
+  * https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
+  * http://www.pirobot.org/wordpress/rtab-map-saves-the-kidnapped-robot/
 
