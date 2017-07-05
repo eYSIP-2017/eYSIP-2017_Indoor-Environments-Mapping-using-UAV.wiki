@@ -5,6 +5,8 @@
   * An octree is a tree data structure in which each internal node has exactly eight children. 
   * Octrees are most often used to partition a three-dimensional space by recursively subdividing it into eight octants
 
+[[images/octree.png]]
+
 * OctoMap
   * The OctoMap library implements a 3D occupancy grid mapping approach, providing data structures and mapping algorithms in C++ particularly suited for robotics
   * The map implementation is based on an Octree and is designed to meet the following requirements:
