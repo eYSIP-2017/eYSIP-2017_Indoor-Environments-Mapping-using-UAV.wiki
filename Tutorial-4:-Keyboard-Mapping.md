@@ -27,3 +27,9 @@
   * Run the script ardrone_get_odometry.py present in cvg_sim_gazebo package to fetch pose of the ardrone in Gazebo and to publish the corresponding transform (tf)
   * Launch rtabmap.launch present in realsense_gazebo_plugin package to start RTAB-Map package which will start the incremental mapping process
   * Start the ARDrone in simulation using the keyboard tele-op script (keyboard.py) present in cvg_sim_gazebo package and move the ARDrone to build a map of the world. 
+
+* Appendix
+1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
+2. Link to install Gazebo7 - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-3. UAV/blob/master/bash_scripts/install_gazebo7.sh
+4. Bash Script to launch all nodes and scripts for keyboard mapping -  https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/keyboard_mapping.sh
+5. Full video link - https://youtu.be/cg0Gf3kulE8
