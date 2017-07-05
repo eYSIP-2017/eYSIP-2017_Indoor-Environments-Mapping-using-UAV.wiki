@@ -23,6 +23,7 @@
   * Move the Kinect camera slowly to map. The 3D map window changes colour based on how fast the camera is being moved:
     1. Black - The camera is being moved sufficiently slow
     2. Yellow - Warning. The camera is being moved fast. RTAB-Map might lose track of the camera’s location
+[[images/black_and_yellow.png]]
     3. Red - RTAB-Map has lost track of the camera’s location. To start the mapping process again point the camera to a previously mapped location and click on the ‘Reset Odometry’ option in the Detection menu.
   * Video link - https://youtu.be/eghTYsVoqck 
 
