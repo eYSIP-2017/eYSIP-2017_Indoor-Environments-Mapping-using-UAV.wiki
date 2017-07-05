@@ -31,11 +31,11 @@
   * Make Realsense camera model nested inside the ARDrone model and edit the pose tag to place it at the appropriate position. Also create a fixed joint between the two models. Refer to [3]
 
 * Appendix
-  1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
-  2. Link to install Gazebo7 - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/install_gazebo7.sh
-  3. Tutorial for nested model and joint - http://gazebosim.org/tutorials?tut=nested_model&cat=build_robot#Joints
-  4. Link to final world file - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/realsense_gazebo_plugin/worlds/ardrone_realsense.world
+1. Github Link for packages - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV
+2. Link to install Gazebo7 - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/bash_scripts/install_gazebo7.sh
+3. Tutorial for nested model and joint - http://gazebosim.org/tutorials?tut=nested_model&cat=build_robot#Joints
+4. Link to final world file - https://github.com/eYSIP-2017/eYSIP-2017_Indoor-Environments-Mapping-using-UAV/blob/master/realsense_gazebo_plugin/worlds/ardrone_realsense.world
 
 * References
-  1. http://gazebosim.org/tutorials/?tut=ros_urdf
-  2. http://sdformat.org
+  * http://gazebosim.org/tutorials/?tut=ros_urdf
+  * http://sdformat.org
