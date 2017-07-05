@@ -25,7 +25,7 @@ Left: Recursive subdivision of a cube into octants. Right: The corresponding oct
 * Localisation and Loop closure detection
   * Loop closure is the problem of recognising a previously-visited location and updating the map accordingly.
   * The loop closure detector in RTAB-Map uses a bag-of-words approach to determinate how likely a new image comes from a previous location or a new location
-  * The visual features used by RTAB-Map can be computed using a number of popular techniques from computer vision including SIFT, SURF, BRIEF, FAST, etc
+  * The visual features used by RTAB-Map can be computed using a number of popular techniques from computer vision including SIFT, SURF, BRIEF, FAST, etc  
 
 [[images/rtabmap-picture.jpg]] [[images/rtabmap-picture-features.jpg]]
 Picture on the right shows the key visual features of the picture on the left as detected by RTAB-MAP  
