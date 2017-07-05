@@ -3,7 +3,7 @@
   
 * Required ROS Packages  
   * For using Realsense R200 camera in Gazebo
-    1. realsense_gazebo_plugin [2] - [1]
+    1. realsense_gazebo_plugin <sup>[2]</sup> - [1]
   * For registering the depth image to colour image frame 
     1. depth_image_proc - [1]
     2. image_common - [1]
